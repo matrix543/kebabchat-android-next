@@ -93,7 +93,7 @@ class DefaultPusherSubscriber(
             lang = "en",
             appDisplayName = buildMeta.applicationName,
             // TODO getDeviceInfoUseCase.execute().displayName().orEmpty()
-            deviceDisplayName = "SchildiNext",
+            deviceDisplayName = "KebabNext",
             url = gateway,
             defaultPayload = createDefaultPayload(pushClientSecret.getSecretForUser(userId)),
             append = isPushKeyUsedByOtherSessionsOnSameServer(pushKey, userId),

@@ -116,3 +116,8 @@ lint/tmp/
 .DS_Store
 
 checkouts/**
+
+# KebabChat Next signing secrets — never commit
+kebabchat-next.keystore
+SIGNING.md
+local.properties

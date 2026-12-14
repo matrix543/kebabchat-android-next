@@ -18,6 +18,7 @@
         <package android:name="${elementClassicPackage}" />
 
         <!-- SchildiChat data migration matching the elementClassicPackage approach but allowing multiple packages -->
+        <package android:name="de.spiritcroc.riotkebab" />
         <package android:name="de.spiritcroc.riotx" />
         <package android:name="de.spiritcroc.riotx.fcm" />
         <package android:name="de.spiritcroc.riotx.foss" />

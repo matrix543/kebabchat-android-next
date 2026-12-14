@@ -29,6 +29,7 @@ class DefaultScLegacyPackageProvider(
 
     private companion object {
         val packageNames = listOf(
+            "de.spiritcroc.riotkebab",
             "de.spiritcroc.riotx",
             "de.spiritcroc.riotx.fcm",
             "de.spiritcroc.riotx.foss",
