@@ -77,27 +77,27 @@ fi
 elVersionYear=`get_prop versionYear "$version_kt"`
 elVersionMonth=`get_prop versionMonth "$version_kt"`
 elVersionRelNumber=`get_prop versionReleaseNumber "$version_kt"`
-scVersionMajor=`get_prop scVersionMajor`
-scVersionMinor=`get_prop scVersionMinor`
-scVersionPatch=`get_prop scVersionPatch`
+kbVersionMajor=`get_prop kbVersionMajor`
+kbVersionMinor=`get_prop kbVersionMinor`
+kbVersionPatch=`get_prop kbVersionPatch`
 previousVersionCode=`grep '^            versionCode = ' "$build_gradle" | sed 's|^            versionCode = ||'`
 
-sc_el_version_append="-ex_${elVersionYear}_${elVersionMonth}_${elVersionRelNumber}"
+kb_el_version_append="-ex_${elVersionYear}_${elVersionMonth}_${elVersionRelNumber}"
 el_version="${elVersionYear}.${elVersionMonth}.${elVersionRelNumber}"
 
 if [ "$bump_type" = "minor" ]; then
-    ((scVersionMinor++)) || true
-    scVersionPatch=0
+    ((kbVersionMinor++)) || true
+    kbVersionPatch=0
 elif [ "$bump_type" = "patch" ]; then
-    ((scVersionPatch++)) || true
+    ((kbVersionPatch++)) || true
 else
     previousVersionName=`grep '^            versionName = "' "$build_gradle" | sed 's|^            versionName = "||;s|"$||'`
     previousElVersionAppend=`echo "$previousVersionName"|sed 's|^[^-]*||'`
-    if [ "$previousElVersionAppend" = "$sc_el_version_append" ]; then
-        ((scVersionPatch++)) || true
+    if [ "$previousElVersionAppend" = "$kb_el_version_append" ]; then
+        ((kbVersionPatch++)) || true
     else
-        ((scVersionMinor++)) || true
-        scVersionPatch=0
+        ((kbVersionMinor++)) || true
+        kbVersionPatch=0
     fi
 fi
 
@@ -124,15 +124,15 @@ else
 fi
 
 # Hardcoded "0" to be bumped to "2" once SCNext gets encouraged over legacy
-sc_base_version="$scVersionMajor.$scVersionMinor.$scVersionPatch"
+kb_base_version="$kbVersionMajor.$kbVersionMinor.$kbVersionPatch"
 
 if [ "$release_type" = "test" ]; then
-    version="$sc_base_version-test${testVersionCount}${sc_el_version_append}"
+    version="$kb_base_version-test${testVersionCount}${kb_el_version_append}"
 else
-    version="${sc_base_version}${sc_el_version_append}"
+    version="${kb_base_version}${kb_el_version_append}"
 fi
 
-new_tag="sc_v$version"
+new_tag="kb_v$version"
 abiExtra=0
 
 if ((preview)); then
@@ -141,9 +141,9 @@ if ((preview)); then
     exit 0
 fi
 
-set_prop "scVersionMajor" "$scVersionMajor"
-set_prop "scVersionMinor" "$scVersionMinor"
-set_prop "scVersionPatch" "$scVersionPatch"
+set_prop "kbVersionMajor" "$kbVersionMajor"
+set_prop "kbVersionMinor" "$kbVersionMinor"
+set_prop "kbVersionPatch" "$kbVersionPatch"
 set_prop "versionCode" "$versionCode"
 set_prop "versionName" "\"$version\""
 
@@ -219,8 +219,8 @@ git add -A
 if [ "$release_type" = "test" ]; then
     git commit -m "Test version $versionCode"
 else
-    git commit -m "Increment version to $sc_base_version"
-    git tag "$new_tag" -m "Version $sc_base_version (${versionCode}0)
+    git commit -m "Increment version to $kb_base_version"
+    git tag "$new_tag" -m "Version $kb_base_version (${versionCode}0)
 
 Based on Element X: $el_version
 

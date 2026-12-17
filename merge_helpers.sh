@@ -103,7 +103,7 @@ upstream_previous_tag() {
 downstream_latest_tag() {
     local commit="HEAD"
     while true; do
-        local tag=`git tag --points-at "$commit" | grep "^sc_v" | head -n 1`
+        local tag=`git tag --points-at "$commit" | grep "^kb_v" | head -n 1`
         if [ ! -z "$tag" ]; then
             echo "$tag"
             break
@@ -149,7 +149,7 @@ downstream_upstream_diff() {
 restore_upstream() {
     local f="$(basename "$1")"
     local path="$(dirname "$1")"
-    local sc_f="tmp_sc_$f"
+    local sc_f="tmp_kb_$f"
     local upstream_f="upstream_$f"
     if [ -e "$path/$f" ]; then
         mv "$path/$f" "$path/$sc_f"
@@ -163,7 +163,7 @@ restore_upstream() {
 restore_sc() {
     local f="$(basename "$1")"
     local path="$(dirname "$1")"
-    local sc_f="tmp_sc_$f"
+    local sc_f="tmp_kb_$f"
     local upstream_f="upstream_$f"
     if [ -e "$path/$f" ]; then
         mv "$path/$f" "$path/$upstream_f"

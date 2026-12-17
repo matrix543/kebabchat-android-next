@@ -131,7 +131,7 @@ android {
     // Use a flavor for common things that the upstream config will not override by the build type
     flavorDimensions += "package"
     productFlavors {
-        create("sc") {
+        create("kb") {
             dimension = "package"
         }
     }

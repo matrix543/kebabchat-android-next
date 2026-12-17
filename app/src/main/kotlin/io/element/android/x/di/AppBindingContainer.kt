@@ -91,7 +91,7 @@ object AppBindingContainer {
         val applicationName = ApplicationConfig.APPLICATION_NAME.takeIf { it.isNotEmpty() } ?: context.getString(R.string.app_name)
         val isEnterprise = isEnterpriseBuild()
         return BuildMeta(
-            scBuildMeta = createScBuildMeta(),
+            scBuildMeta = createKbBuildMeta(),
             isDebuggable = BuildConfig.DEBUG,
             buildType = buildType,
             applicationName = applicationName,

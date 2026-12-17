@@ -13,5 +13,5 @@ version_kt="$mydir/plugins/src/main/kotlin/Versions.kt"
 elVersionYear=`get_prop versionYear "$version_kt"`
 elVersionMonth=`get_prop versionMonth "$version_kt"`
 elVersionRelNumber=`get_prop versionReleaseNumber "$version_kt"`
-tag="sc_last_ex_${elVersionYear}_${elVersionMonth}_${elVersionRelNumber}"
+tag="kb_last_ex_${elVersionYear}_${elVersionMonth}_${elVersionRelNumber}"
 git tag "$tag" || true

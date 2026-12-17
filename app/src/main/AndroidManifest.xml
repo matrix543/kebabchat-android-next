@@ -16,7 +16,7 @@
         android:enableOnBackInvokedCallback="true"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
-        android:label="@string/sc_app_name"
+        android:label="@string/kb_app_name"
         android:localeConfig="@xml/locales_config"
         android:networkSecurityConfig="@xml/network_security_config"
         android:supportsRtl="true"
@@ -51,7 +51,7 @@
         -->
         <activity
             android:name=".MainActivity"
-            android:label="@string/sc_app_name_launcher"
+            android:label="@string/kb_app_name_launcher"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode"
             android:exported="true"
             android:launchMode="singleTask"

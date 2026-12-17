@@ -44,8 +44,8 @@ android {
     defaultConfig {
         //applicationId = BuildTimeConfig.APPLICATION_ID
         applicationId = "chat.kebab.android"
-        versionCode = 1280
-        versionName = "0.11.10-ex_26_12_0"
+        versionCode = 1281
+        versionName = "0.11.11-ex_26_12_0"
         targetSdk = Versions.TARGET_SDK
 
         // Used by the activity-alias ".ElementLinksActivity" in AndroidManifest.xml
@@ -217,55 +217,55 @@ android {
 }
 
 // SC: downstream package name and versioning, overriding Element default config while reducing merge conflicts
-val scVersionMajor = 0
-val scVersionMinor = 11
-val scVersionPatch = 10
+val kbVersionMajor = 0
+val kbVersionMinor = 11
+val kbVersionPatch = 10
 // Following val is set by increment_version.sh based on the values above
-val scVersionMain = "0.7.6"
+val kbVersionMain = "0.7.6"
 android {
     // Use a flavor for common things that the upstream config will not override by the build type
     flavorDimensions += "package"
-    flavorDimensions += "sc-variant"
+    flavorDimensions += "kb-variant"
     productFlavors {
         // Common upstream overrides across all sc variants - only one flavor for this dimension to ensure it's picked up!
-        create("sc") {
+        create("kb") {
             dimension = "package"
-            versionCode = 1280
-            versionName = "0.11.10-ex_26_12_0"
+            versionCode = 1281
+            versionName = "0.11.11-ex_26_12_0"
             isDefault = true
         }
         // SC variants for different release tracks. Cannot do actual release types for those since fdroid build tools always want `release` builds.
         create("default") {
-            dimension = "sc-variant"
+            dimension = "kb-variant"
             applicationId = "chat.kebab.android"
             isDefault = true
-            resValue("string", "sc_app_name", "KebabChat Next")
-            resValue("string", "sc_app_name_launcher", "KebabNext")
+            resValue("string", "kb_app_name", "KebabChat Next")
+            resValue("string", "kb_app_name_launcher", "KebabChatNext")
         }
         create("beta") {
-            dimension = "sc-variant"
+            dimension = "kb-variant"
             applicationId = "chat.kebab.next"
-            resValue("string", "sc_app_name", "KebabChat Next (Beta)")
-            resValue("string", "sc_app_name_launcher", "KebabNext β")
+            resValue("string", "kb_app_name", "KebabChat Next (Beta)")
+            resValue("string", "kb_app_name_launcher", "KebabChatNext β")
         }
         create("internal") {
-            dimension = "sc-variant"
+            dimension = "kb-variant"
             applicationId = "chat.kebab.next.internal"
-            resValue("string", "sc_app_name", "KebabChat Next (Internal)")
-            resValue("string", "sc_app_name_launcher", "KebabNext[i]")
+            resValue("string", "kb_app_name", "KebabChat Next (Internal)")
+            resValue("string", "kb_app_name_launcher", "KebabChatNext[i]")
         }
     }
     // Build types to override some more upstream values
     buildTypes {
         named("debug") {
             resValue("string", "app_name", "KebabChat Next dbg")
-            buildConfigField("String", "SC_VERSION_MAIN", "\"$scVersionMain\"")
-            buildConfigField("String", "SC_VERSION_ELEMENT", "\"${Versions.VERSION_NAME}\"")
+            buildConfigField("String", "KB_VERSION_MAIN", "\"$kbVersionMain\"")
+            buildConfigField("String", "KB_VERSION_ELEMENT", "\"${Versions.VERSION_NAME}\"")
         }
         named("release") {
             resValue("string", "app_name", "KebabChat Next")
-            buildConfigField("String", "SC_VERSION_MAIN", "\"$scVersionMain\"")
-            buildConfigField("String", "SC_VERSION_ELEMENT", "\"${Versions.VERSION_NAME}\"")
+            buildConfigField("String", "KB_VERSION_MAIN", "\"$kbVersionMain\"")
+            buildConfigField("String", "KB_VERSION_ELEMENT", "\"${Versions.VERSION_NAME}\"")
         }
     }
 }
