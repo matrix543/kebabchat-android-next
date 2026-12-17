@@ -121,3 +121,6 @@ checkouts/**
 kebabchat-next.keystore
 SIGNING.md
 local.properties
+agent.md
+deploy.sh
+SIGNING.sh

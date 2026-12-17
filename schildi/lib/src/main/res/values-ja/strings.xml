@@ -6,7 +6,7 @@
     <string name="sc_space_unread_counts_mode_title">未読数をまとめる</string>
     <string name="sc_pref_el_typography_title">Elementのフォント設定</string>
     <string name="sc_pref_pl_display_name_summary_warning">メンバー一覧が完全に取得されるまでは安定して動作しません</string>
-    <string name="sc_onboarding_welcome_summary">カメたちをMatrixに連れていこう</string>
+    <string name="sc_onboarding_welcome_summary">Matrixでケバブを食べよう</string>
     <string name="sc_space_unread_counts_mode_chats">未読チャットを数える</string>
     <string name="sc_action_mark_as_read">既読にする</string>
     <string name="sc_pref_dev_quick_options">クイック設定</string>
@@ -24,7 +24,7 @@
     <string name="sc_space_swipe_summary">チャットの概要を水平にドラッグしてスペースを切り替える</string>
     <string name="sc_pref_sc_floating_date_title">日付の表示場所を固定</string>
     <string name="sc_pref_fast_transitions_title">高速遷移</string>
-    <string name="sc_pref_tweaks_title">カメ的な調整</string>
+    <string name="sc_pref_tweaks_title">ケバブ的な調整</string>
     <string name="sc_pref_category_general_behaviour">振る舞い</string>
     <string name="sc_pref_sc_themes_title">SCテーマ</string>
     <string name="sc_pref_sc_layout_title">SCレイアウト</string>

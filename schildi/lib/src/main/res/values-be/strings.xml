@@ -3,8 +3,8 @@
     <string name="sc_action_apply">Прымяніць</string>
     <string name="sc_action_low_priority">Нізкі прыярытэт</string>
     <string name="sc_onboarding_welcome_title">Вітаем у KebabChat</string>
-    <string name="sc_onboarding_welcome_summary">Прыўносім чарапах у Matrix</string>
-    <string name="sc_pref_tweaks_title">Чарапахавы налады</string>
+    <string name="sc_onboarding_welcome_summary">Ядзім кебаб у Matrix</string>
+    <string name="sc_pref_tweaks_title">Кебаб-налады</string>
     <string name="sc_pref_sc_themes_title">Тэма SC</string>
     <string name="sc_pref_sc_themes_summary">Адключыць залежнасць ад тэмы Element.</string>
     <string name="sc_pref_el_theme_title">Тэма Element</string>

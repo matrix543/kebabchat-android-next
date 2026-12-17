@@ -68,8 +68,8 @@
     <string name="sc_upstream_feature_flag_room_list_filters">Фільтри списку кімнат</string>
     <string name="sc_compact_root_spaces_summary">Показати піктограму без імені для кореневих просторів</string>
     <string name="sc_onboarding_welcome_title">Вітаю у KebabChat</string>
-    <string name="sc_onboarding_welcome_summary">Введення черепах у Matrix</string>
-    <string name="sc_pref_tweaks_title">Налаштування черепахи</string>
+    <string name="sc_onboarding_welcome_summary">Їмо кебаб у Matrix</string>
+    <string name="sc_pref_tweaks_title">Налаштування кебабу</string>
     <string name="sc_sync_read_receipt_and_marker_summary">Завжди встановлювати маркер прочитаних повідомлень (те, що бачать інші, і те, що підраховує кількість ваших непрочитаних повідомлень) на те саме повідомлення, що і маркер повністю прочитаних повідомлень (рядок нових повідомлень при перегляді чату)</string>
     <string name="sc_pref_prefer_fullscreen_reaction_sheet_summary">Дозвольте вікну вибору реакції на емодзі одразу ж розгортатися на всю ширину при відкритті</string>
     <string name="sc_pseudo_space_spaceless">Чати не додані до просторів</string>

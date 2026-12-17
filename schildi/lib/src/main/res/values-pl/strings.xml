@@ -3,8 +3,8 @@
     <string name="sc_action_apply">Zastosuj</string>
     <string name="sc_action_low_priority">Niski protytet</string>
     <string name="sc_onboarding_welcome_title">Witamy w KebabChat</string>
-    <string name="sc_onboarding_welcome_summary">Wprowadzenie żółwi do Matrix</string>
-    <string name="sc_pref_tweaks_title">Żółwie sztuczki</string>
+    <string name="sc_onboarding_welcome_summary">Jedzenie kebaba w Matrix</string>
+    <string name="sc_pref_tweaks_title">Kebabowe sztuczki</string>
     <string name="sc_pref_sc_themes_title">Motyw SC</string>
     <string name="sc_pref_sc_themes_summary">Wyłącz zgodność z motywami Element.</string>
     <string name="sc_pref_el_theme_title">Motyw Element</string>

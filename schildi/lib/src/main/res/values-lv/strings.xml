@@ -10,8 +10,8 @@
     <string name="sc_onboarding_welcome_title">Laipni lūdzam KebabChat!</string>
     <string name="sc_action_mark_as_unread">Atzīmēt ka nelasītu</string>
     <string name="sc_pref_screen_experimental_title">Izmēģinājuma</string>
-    <string name="sc_onboarding_welcome_summary">Ievedam bruņurupučus Matrix</string>
-    <string name="sc_pref_tweaks_title">Bruņurupuča piedares</string>
+    <string name="sc_onboarding_welcome_summary">Ēdam kebabu Matrix</string>
+    <string name="sc_pref_tweaks_title">Kebaba piedares</string>
     <string name="sc_pref_pl_display_name_summary_warning">Nedarbojas uzticami, kad dalībnieku saraksts vēl nav pilnībā iegūts</string>
     <string name="sc_pref_el_typography_title">Element tipogrāfija</string>
     <string name="sc_pref_el_typography_summary">Izmantot Element fonta iestatījumus ar lielāku ziņu tekstu</string>

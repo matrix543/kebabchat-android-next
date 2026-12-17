@@ -2,8 +2,8 @@
 <resources>
     <string name="sc_action_low_priority">Baixa prioridade</string>
     <string name="sc_onboarding_welcome_title">Boas-vindas ao KebabChat</string>
-    <string name="sc_onboarding_welcome_summary">Trazendo tartarugas para a Matrix</string>
-    <string name="sc_pref_tweaks_title">Ajustes da tartaruga</string>
+    <string name="sc_onboarding_welcome_summary">Comendo kebab na Matrix</string>
+    <string name="sc_pref_tweaks_title">Ajustes do kebab</string>
     <string name="sc_pref_sc_themes_title">Tema do SC</string>
     <string name="sc_pref_sc_floating_date_title">Data flutuante</string>
     <string name="sc_action_apply">Aplicar</string>

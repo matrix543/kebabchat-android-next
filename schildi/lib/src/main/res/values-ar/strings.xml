@@ -3,7 +3,7 @@
     <string name="sc_action_apply">تطبيق</string>
     <string name="sc_action_low_priority">اولوية منخفضة</string>
     <string name="sc_onboarding_welcome_title">مرحبا في تطبيق KebabChat</string>
-    <string name="sc_onboarding_welcome_summary">إدخال السلاحف إلى بروتكول ماتريكس</string>
+    <string name="sc_onboarding_welcome_summary">أكل الكباب في ماتريكس</string>
     <string name="sc_pref_tweaks_title">اعدادات تطبيق KebabChat</string>
     <string name="sc_pref_sc_themes_title">مظهر SC</string>
     <string name="sc_pref_sc_themes_summary">تعطيل إتّباع مظهر تطبيق Element.</string>

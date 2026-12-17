@@ -31,10 +31,10 @@
     <string name="sc_pref_sc_themes_summary">Отключите, чтобы использовать тему из Element.</string>
     <string name="sc_space_unread_counts_mode_title">Общее количество непрочитанных</string>
     <string name="sc_pref_sc_timeline_layout_title">SC компановка беседы</string>
-    <string name="sc_onboarding_welcome_summary">Привносим черепах в Matrix</string>
+    <string name="sc_onboarding_welcome_summary">Едим кебаб в Matrix</string>
     <string name="sc_pref_el_typography_title">Типография Element</string>
     <string name="sc_pref_sc_overview_layout_title">SC компановка обзора</string>
-    <string name="sc_pref_tweaks_title">Черепашьи настройки</string>
+    <string name="sc_pref_tweaks_title">Кебаб-настройки</string>
     <string name="sc_push_info_summary">Просмотр информации об отладке push-уведомлений</string>
     <string name="sc_pref_notification_only_alert_once_summary">Отключить звуковые оповещения для новых сообщений, если для этого чата уже есть открытое оповещение</string>
     <string name="sc_pref_sc_themes_title">SC тема</string>

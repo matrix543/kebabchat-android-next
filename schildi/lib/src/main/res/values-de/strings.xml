@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="sc_pref_tweaks_title">Schildi Extras</string>
+    <string name="sc_pref_tweaks_title">Kebab-Extras</string>
     <string name="sc_pref_restore_defaults">Standardwerte wiederherstellen</string>
     <string name="sc_pref_restore_authors_choice">Wahl des Autors</string>
     <string name="sc_push_info_title">Push-Info</string>
@@ -32,7 +32,7 @@
     <string name="sc_pref_bury_low_priority_title">Niedrige Priorität nach unten</string>
     <string name="sc_pref_client_side_sort_title">Client-seitiges Sortieren</string>
     <string name="sc_pref_fast_transitions_summary">Beschleunigte Fensteranimation</string>
-    <string name="sc_onboarding_welcome_summary">Bringt Schildkröten in die Matrix</string>
+    <string name="sc_onboarding_welcome_summary">Kebab essen in der Matrix</string>
     <string name="sc_pref_pl_display_name_title">Name je nach Rolle einfärben</string>
     <string name="sc_pref_compact_app_bar_title">Kompakte App-Leiste</string>
     <string name="sc_pref_compact_app_bar_summary">Niemals die obere App-Leiste erweitern</string>

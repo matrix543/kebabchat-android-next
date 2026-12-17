@@ -6,10 +6,10 @@
 
     <!-- Onboarding -->
     <string name="sc_onboarding_welcome_title">Welcome to KebabChat</string>
-    <string name="sc_onboarding_welcome_summary">Bringing turtles into the Matrix</string>
+    <string name="sc_onboarding_welcome_summary">Eating kebab in the Matrix</string>
 
     <!-- KebabChat settings -->
-    <string name="sc_pref_tweaks_title">Turtle tweaks</string>
+    <string name="sc_pref_tweaks_title">Kebab extras</string>
     <string name="sc_pref_sc_themes_title">SC theme</string>
     <string name="sc_pref_sc_themes_summary">Disable to follow Element\'s theme.</string>
     <string name="sc_pref_el_theme_title">Element theme</string>
