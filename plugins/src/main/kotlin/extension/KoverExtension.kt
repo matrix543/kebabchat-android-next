@@ -108,9 +108,9 @@ fun Project.setupKover() {
 
         // If it's the root project, set up kover for subprojects
         if (project.path == ":") {
-            for (project in project.subprojects) {
-                if (project.path !in excludedKoverSubProjects && project.isolated.projectDirectory.file("build.gradle.kts").asFile.exists()) {
-                    kover(project)
+            for (subProject in project.subprojects) {
+                if (subProject.path !in excludedKoverSubProjects && subProject.isolated.projectDirectory.file("build.gradle.kts").asFile.exists()) {
+                    kover(dependencies.project(subProject.path))
                 }
             }
         }
@@ -256,8 +256,8 @@ fun Project.setupKover() {
 
 fun KoverVariantCreateConfig.defaultVariants(project: Project) {
     if (project.path == ":app") {
-        addWithDependencies("fdroidScDefaultDebug")
+        addWithDependencies("fdroidKbDefaultDebug")
     } else {
-        addWithDependencies("fdroidScDefaultDebug", "jvm", optional = true)
+        addWithDependencies("fdroidKbDefaultDebug", "jvm", optional = true)
     }
 }

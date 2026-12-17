@@ -179,6 +179,6 @@ private fun DependencyHandlerScope.addAll(
 ) {
     val subProjects = project.rootProject.subprojects.filter { it.path.startsWith(modulePrefix) && it.path.endsWith(moduleSuffix) }
     for (p in subProjects) {
-        add("implementation", p)
+        add("implementation", dependencies.project(p.path))
     }
 }

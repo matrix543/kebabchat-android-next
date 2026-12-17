@@ -48,7 +48,7 @@ fun Project.configureCommonQualityChecks() {
         config.from(isolated.rootProject.projectDirectory.file("tools/detekt/detekt.yml"))
     }
     dependencies.add("detektPlugins", catalog.detekt.compose.rules)
-    dependencies.add("detektPlugins", dependencies.project(mapOf("path" to ":tests:detekt-rules")))
+    dependencies.add("detektPlugins", dependencies.project(":tests:detekt-rules"))
 
     tasks.withType<Detekt>().configureEach {
         exclude("io/element/android/tests/konsist/failures/**")
