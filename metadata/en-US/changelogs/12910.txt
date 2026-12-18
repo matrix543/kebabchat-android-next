@@ -1,0 +1,5 @@
+- Update Schidi to Kebabchat
+- changed more strings
+- Fix Project-object dependency notation deprecations in build logic
+- Rename sc flavor to kb everywhere in the build
+- Remove remaining sc-named source dirs replaced by kb rename

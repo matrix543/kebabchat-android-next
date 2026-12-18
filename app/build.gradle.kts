@@ -45,8 +45,8 @@ android {
     defaultConfig {
         //applicationId = BuildTimeConfig.APPLICATION_ID
         applicationId = "chat.kebab.android"
-        versionCode = 1281
-        versionName = "0.11.11-ex_26_12_0"
+        versionCode = 1291
+        versionName = "0.12.0-ex_26_12_1"
         targetSdk = Versions.TARGET_SDK
 
         // Used by the activity-alias ".ElementLinksActivity" in AndroidManifest.xml
@@ -219,8 +219,8 @@ android {
 
 // SC: downstream package name and versioning, overriding Element default config while reducing merge conflicts
 val kbVersionMajor = 0
-val kbVersionMinor = 11
-val kbVersionPatch = 10
+val kbVersionMinor = 12
+val kbVersionPatch = 0
 // Following val is set by increment_version.sh based on the values above
 val kbVersionMain = "0.7.6"
 android {
@@ -231,8 +231,8 @@ android {
         // Common upstream overrides across all sc variants - only one flavor for this dimension to ensure it's picked up!
         create("kb") {
             dimension = "package"
-            versionCode = 1281
-            versionName = "0.11.11-ex_26_12_0"
+            versionCode = 1291
+            versionName = "0.12.0-ex_26_12_1"
             isDefault = true
         }
         // SC variants for different release tracks. Cannot do actual release types for those since fdroid build tools always want `release` builds.
